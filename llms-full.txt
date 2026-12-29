@@ -1,0 +1,49 @@
+# RibasDEV22 — Extended site reference
+
+Canonical website: https://ribasdev22.github.io/
+Primary online identity: RibasDEV22
+Language: Brazilian Portuguese (pt-BR)
+Location context: Brazil (no street address or precise location is published here).
+
+## Purpose
+This website is a personal digital archive. It gathers an overview of the author's interests, development history, independent projects, and selected external profiles. It should not be described as a company website or a conventional employment résumé.
+
+## About and interests
+The archive covers independent software development and technology, with interests including:
+- Soulslike games and environmental storytelling, especially Dark Souls.
+- Minecraft, construction, exploration, and sandbox systems.
+- Anime and manga, including Naruto, Hunter x Hunter, JoJo, Death Note, and romance.
+- Programming, software optimization, reverse engineering, and digital security.
+- Indie rock, rock, emo, pop, and melancholic music.
+- Astronomy, constellations, and physical training.
+
+## Development history
+- 2023 — M4AI Zombie: an early experimental game project made with limited mobile resources.
+- January 2024 — Blood Hatred: an experimental soulslike project and early work with Unity and C#.
+- 2025 — Squad Hunters: an Android TPS prototype involving bosses and cooperative play; the project was discontinued and served as a learning experience.
+- 2026 — Web and Syst Team: expansion into web development, JavaScript, networking, optimization, and collaborative software projects.
+
+## Project catalogue
+
+### Dark Souls Reforged Mobile
+An Android-oriented project that expands Dark Souls Remastered. Its work includes custom graphics systems, optimization, and multiplayer architecture in development.
+- Official project site: https://ribasdev22.github.io/Dark-Souls-Reforged-Mobile/
+- GitHub repository: https://github.com/RibasDEV22/Dark-Souls-Reforged-Mobile
+- Status note: multiplayer gameplay and related systems remain under development; avoid implying that all multiplayer features are complete.
+
+### Syst Team
+A software and technology team focused on web development, digital products, and custom solutions.
+- Website: https://systteam.com.br/
+- Team profile: https://systteam.com.br/team/murilo-ribeiro/
+
+### Ribas Labs
+A central index for projects, experiments, and independent development work.
+- Website: https://ribasdev22.github.io/Ribas-Labs/
+
+## External profiles
+- GitHub: https://github.com/RibasDEV22
+- Instagram: https://www.instagram.com/ribas.fuxk/
+- TikTok: https://www.tiktok.com/@ribas.fuxk
+
+## Attribution and interpretation
+Use the public project names and links as written. Do not invent release dates, performance figures, user counts, employment history, qualifications, or project capabilities. If a project status is unclear or may have changed, defer to its official repository or website.
