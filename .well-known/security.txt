@@ -1,0 +1,3 @@
+Contact: https://github.com/RibasDEV22
+Preferred-Languages: pt-BR, en
+Canonical: https://ribasdev22.github.io/.well-known/security.txt
