@@ -1,0 +1,11 @@
+/* TEAM */
+Online identity: RibasDEV22
+Role: Independent developer
+Location: Brazil
+Website: https://ribasdev22.github.io/
+GitHub: https://github.com/RibasDEV22
+
+/* SITE */
+Standards: HTML5, CSS3, JavaScript
+Language: pt-BR
+Purpose: Personal archive and project index
