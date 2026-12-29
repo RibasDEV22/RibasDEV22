@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">RibasDEV22 — Personal Archive</title>
+  <desc id="desc">Arquivo pessoal sobre desenvolvimento independente, tecnologia, programação, jogos e projetos.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#09090b"/>
+      <stop offset=".58" stop-color="#15111c"/>
+      <stop offset="1" stop-color="#09090b"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#a987dc" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#a987dc" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse">
+      <path d="M42 0H0V42" fill="none" stroke="#cbb6ec" stroke-opacity=".075" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="line" x1="0" x2="1">
+      <stop stop-color="#a987dc" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#a987dc" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#a987dc" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect width="1200" height="630" fill="url(#grid)"/>
+  <circle cx="930" cy="275" r="390" fill="url(#glow)"/>
+  <circle cx="930" cy="275" r="205" fill="none" stroke="#c7a9f0" stroke-opacity=".18"/>
+  <circle cx="930" cy="275" r="260" fill="none" stroke="#c7a9f0" stroke-opacity=".12" stroke-dasharray="3 12"/>
+  <ellipse cx="930" cy="275" rx="310" ry="100" transform="rotate(-28 930 275)" fill="none" stroke="#c7a9f0" stroke-opacity=".2"/>
+  <circle cx="1114" cy="180" r="5" fill="#d7c0f4"/>
+  <circle cx="756" cy="382" r="3" fill="#d7c0f4" fill-opacity=".7"/>
+  <path d="M80 105H1120" stroke="url(#line)" stroke-width="1"/>
+  <path d="M80 525H1120" stroke="url(#line)" stroke-width="1"/>
+  <text x="82" y="82" fill="#bca4dc" font-family="monospace" font-size="17" letter-spacing="5">PERSONAL DIGITAL ARCHIVE</text>
+  <text x="78" y="300" fill="#f0edf4" font-family="Arial, Helvetica, sans-serif" font-size="94" font-weight="700" letter-spacing="-5">RIBASDEV22</text>
+  <text x="84" y="365" fill="#b8a9c9" font-family="Arial, Helvetica, sans-serif" font-size="27" letter-spacing=".5">Tecnologia · Desenvolvimento · Projetos</text>
+  <text x="84" y="475" fill="#8c8296" font-family="monospace" font-size="16" letter-spacing="3">BRAZIL  /  INDEPENDENT DEVELOPMENT</text>
+  <text x="1115" y="570" fill="#8c8296" font-family="monospace" font-size="13" text-anchor="end" letter-spacing="2">RIBASDEV22.GITHUB.IO</text>
+</svg>
